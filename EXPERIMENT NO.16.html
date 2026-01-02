@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .hidden { display: none; }
+    .highlight { color: red; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <p id="text">Hello World</p>
+  <button onclick="toggle()">Toggle Visibility</button>
+  <button onclick="toggleClass()">Toggle Class</button>
+
+  <script>
+    function toggle() {
+      let el = document.getElementById("text");
+      el.classList.toggle("hidden");
+    }
+
+    function toggleClass() {
+      let el = document.getElementById("text");
+      el.classList.toggle("highlight");
+    }
+  </script>
+</body>
+</html>

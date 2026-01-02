@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="container"></div>
+  <button onclick="addElement()">Add</button>
+  <button onclick="removeElement()">Remove</button>
+
+  <script>
+    function addElement() {
+      let p = document.createElement("p");
+      p.innerText = "New Paragraph";
+      p.id = "newPara";
+      document.getElementById("container").appendChild(p);
+    }
+
+    function removeElement() {
+      let p = document.getElementById("newPara");
+      if (p) p.remove();
+    }
+  </script>
+</body>
+</html>
